@@ -1,0 +1,2 @@
+"""CLI client module."""
+
